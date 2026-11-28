@@ -1,14 +1,8 @@
-**WhatsKeep 1.0.1** – a private, offline archive of the notifications you choose to keep, including WhatsApp messages.
+WhatsKeep 1.0.2 ties the app into TorusApps.com.
 
-- **New:** More apps, Check for updates and the WhatsKeep website, in Settings and About. They open in your browser; WhatsKeep still has no internet permission.
-- The bottom bar now sits flat on the bottom edge of the screen on phones with gesture or button navigation.
-- Choosing where to save or restore a backup or export no longer locks the app again when you come back.
-- Backups and exports now save to storage locations, such as some cloud folders, that refused them before.
-- The WhatsApp tab and the app filter read the archive in the background, so the screen stays smooth with a large archive.
-- Switches show a coloured track when they are on.
+- More apps now opens torusapps.com in your browser; the list of apps inside WhatsKeep is gone.
+- Check for updates and the website link open the WhatsKeep page on torusapps.com.
+- About: Developed by Jonathan Jackson, Privacy policy and Email hello@torusapps.com.
+- A short opening screen when the app starts (tap to skip).
 
-Installs over WhatsKeep 1.0.0 and keeps everything you have saved. Android 10 or later.
-
-WhatsKeep is for keeping notifications on your own phone. Do not install it on anyone else's phone without their permission – see https://customgpter.github.io/whatskeep/terms.html#law
-
-SHA-256 (WhatsKeep.apk): 78d04bc5db436cce581911e1fd37add721c89aeadd2d953992bbf9d5c2b92bf2
+WhatsKeep still has no internet permission. Same key: installs over 1.0.1 and keeps everything saved.
