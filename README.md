@@ -21,7 +21,7 @@ WhatsKeep saves the notifications from the apps you choose, including WhatsApp, 
 
 ### Reading
 
-- **Three tabs:** Every notification, WhatsApp conversations, and saved pictures, each with its own search.
+- **Three tabs:** Every notification, WhatsApp conversations with one entry for each chat, and saved pictures, each with its own search.
 - **Search and filters:** Search every word, sender and app. Filter by favourites, app, date and changed messages.
 - **Changes kept:** When a notification changes, the earlier text is kept and the new one is marked as an update.
 - **Export:** Save any message as a text file or its picture as a JPEG, wherever you choose.
